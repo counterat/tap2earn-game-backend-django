@@ -21,4 +21,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('api-auth/', include('rest_framework.urls', namespace='rest_framework')),
     path("api/v1/", include("user.urls")),   
+    path("api/v1/", include("task.urls")),  
+    path("api/v1/", include("booster.urls")),  
 ]
