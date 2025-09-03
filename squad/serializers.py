@@ -21,5 +21,6 @@ class SquadSerializer(serializers.HyperlinkedModelSerializer):
             "title",
             "link_to_squad",
             "created_at"
+            "coins"
         ]
     

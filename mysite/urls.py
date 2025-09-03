@@ -23,4 +23,5 @@ urlpatterns = [
     path("api/v1/", include("user.urls")),   
     path("api/v1/", include("task.urls")),  
     path("api/v1/", include("booster.urls")),  
+    path("api/v1/", include("squad.urls"))
 ]
