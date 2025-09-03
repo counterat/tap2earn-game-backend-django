@@ -7,6 +7,7 @@ class Task(models.Model):
     id = models.BigIntegerField(primary_key=True)
     name = models.CharField(max_length=255) 
     reward = models.IntegerField()
+    link = models.URLField(blank=True)
     is_permanent = models.BooleanField(default=False)
     photo_url = models.URLField(unique=True)
     created_at = models.DateTimeField(auto_now_add=True)
